@@ -6,7 +6,7 @@ FROM docker.io/library/rust:1-alpine@sha256:8d0e82abfdf9a38071e07cabc5afba4ddbe0
 RUN apk add --no-cache musl-dev ca-certificates
 # cargo-auditable embeds the dependency list in the binary, so image scanners
 # (Trivy, `cargo audit bin`) can check the shipped binary, not just Cargo.lock.
-RUN cargo install cargo-auditable --version 0.7.7 --locked
+RUN cargo install cargo-auditable --version 0.7.8 --locked
 WORKDIR /src
 
 # Dependency layer (cached while Cargo.toml/Cargo.lock don't change).

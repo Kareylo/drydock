@@ -39,7 +39,7 @@ jobs:
         run: |
           # Licenses, crates.io-only sources, yanked crates: see deny.toml.
           # Pinned like cargo-audit: bump by hand.
-          cargo install cargo-deny --version 0.22.0 --locked
+          cargo install cargo-deny --version 0.22.2 --locked
           cargo deny check
 
   image-scan:
